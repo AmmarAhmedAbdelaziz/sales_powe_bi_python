@@ -1,0 +1,501 @@
+store_id,region,country,state_province,city,zip_postal_code,currency
+STR-0001,West,United States,Florida,Unknown,80324-7014,EUR
+STR-0002,West,Australia,Ontario,New York,31555,Usd
+STR-0003,South,United States,California,Los Angeles,74555-5861,EUR
+STR-0004,Unknown,Canada,Texas,Philadelphia,Unknown,CAD
+STR-0005,Central,United States,New York,Paris,Unknown,USD
+STR-0006,North,Unknown,New York,London,84657,Usd
+STR-0007,East,Australia,Ontario,Chicago,Unknown,EUR
+STR-0008,North,France,Florida,New York,Unknown,GBP
+STR-0009,Central,Germany,Unknown,Paris,10643,CAD
+STR-0010,West,Australia,California,London,57437,GBP
+STR-0011,East,Australia,Texas,San Antonio,56424-4221,EUR
+STR-0012,West,United Kingdom,Texas,New York,77861,AUD
+STR-0013,South,Germany,New York,Phoenix,Unknown,AUD
+STR-0014,Unknown,Canada,Unknown,New York,Unknown,Usd
+STR-0015,North,United Kingdom,New York,Paris,Unknown,Usd
+STR-0016,East,France,Unknown,Toronto,Unknown,CAD
+STR-0017,East,United Kingdom,Florida,Houston,58656,EUR
+STR-0018,West,United States,New York,Sydney,70791-4970,Usd
+STR-0019,West,United States,California,Toronto,75315,CAD
+STR-0020,North,France,Unknown,London,12129,
+STR-0021,West,United Kingdom,New York,Sydney,44583-8527,USD
+STR-0022,North,Germany,California,Houston,53021,
+STR-0023,East,France,Ontario,Toronto,61354-5265,AUD
+STR-0024,South,United States,Unknown,Los Angeles,79486,CAD
+STR-0025,East,Canada,Florida,Berlin,Unknown,EUR
+STR-0026,Central,United States,Texas,Toronto,Unknown,GBP
+STR-0027,Central,France,New York,New York,46164,CAD
+STR-0028,Central,Australia,New York,Paris,Unknown,EUR
+STR-0029,North,Unknown,Ontario,London,Unknown,
+STR-0030,Central,Canada,Unknown,New York,21767,GBP
+STR-0031,North,France,New York,Los Angeles,20809,EUR
+STR-0032,East,Germany,Ontario,Los Angeles,Unknown,GBP
+STR-0033,North,United States,New York,New York,27532,
+STR-0034,North,Canada,New York,Toronto,92314,Usd
+STR-0035,South,United States,New York,Philadelphia,82965,USD
+STR-0036,East,Australia,Ontario,Berlin,75802-5500,GBP
+STR-0037,Unknown,Canada,New York,Berlin,80385,EUR
+STR-0038,West,United States,Texas,Philadelphia,85844-6872,
+STR-0039,South,Australia,California,Paris,Unknown,GBP
+STR-0040,West,United States,Florida,New York,Unknown,Usd
+STR-0041,West,Canada,California,Paris,Unknown,USD
+STR-0042,South,United States,Unknown,New York,59637,Usd
+STR-0043,Central,United States,California,New York,99755,AUD
+STR-0044,West,Canada,New York,London,Unknown,GBP
+STR-0045,South,Canada,New York,Los Angeles,65525,GBP
+STR-0046,East,United Kingdom,Florida,Paris,Unknown,AUD
+STR-0047,South,Canada,New York,Chicago,98926-7013,
+STR-0048,West,France,Ontario,Houston,Unknown,EUR
+STR-0049,North,Canada,Ontario,Phoenix,10644-2956,
+STR-0050,West,United States,Ontario,New York,58952-5172,Usd
+STR-0051,West,United States,Florida,Sydney,80150,USD
+STR-0052,Unknown,United States,Unknown,Chicago,88352-7179,CAD
+STR-0053,North,Australia,New York,Houston,52077-8771,CAD
+STR-0054,Central,Canada,Unknown,London,73291-9490,USD
+STR-0055,Unknown,United Kingdom,Florida,Unknown,47703,CAD
+STR-0056,Central,France,Unknown,New York,Unknown,EUR
+STR-0057,East,France,Florida,Unknown,Unknown,Usd
+STR-0058,West,Canada,Ontario,Berlin,87116,usd
+STR-0059,East,Australia,New York,Phoenix,76961-7418,AUD
+STR-0060,East,France,Florida,New York,Unknown,CAD
+STR-0061,East,France,Ontario,Unknown,17519,
+STR-0062,East,United States,Ontario,London,23760-6348,Usd
+STR-0063,South,Australia,New York,Sydney,32411-2498,CAD
+STR-0064,Unknown,Canada,New York,San Antonio,10328,usd
+STR-0065,South,Germany,New York,Los Angeles,94021-6562,AUD
+STR-0066,North,Canada,Florida,Philadelphia,13609,USD
+STR-0067,Central,United Kingdom,Texas,Houston,Unknown,EUR
+STR-0068,North,United Kingdom,Texas,Chicago,96115,CAD
+STR-0069,East,Australia,Texas,London,Unknown,EUR
+STR-0070,West,Canada,California,Chicago,35389,CAD
+STR-0071,South,United Kingdom,New York,Paris,49261,Usd
+STR-0072,South,Germany,Ontario,San Antonio,Unknown,GBP
+STR-0073,East,United States,Texas,New York,Unknown,USD
+STR-0074,Central,Canada,Florida,Philadelphia,Unknown,USD
+STR-0075,East,United States,California,New York,89161,EUR
+STR-0076,West,United States,New York,Unknown,Unknown,usd
+STR-0077,Central,Germany,Florida,New York,Unknown,usd
+STR-0078,South,France,New York,London,41092-3662,usd
+STR-0079,Central,France,Texas,New York,Unknown,AUD
+STR-0080,Unknown,Unknown,New York,New York,24035-8089,AUD
+STR-0081,South,United Kingdom,California,London,10033-7609,CAD
+STR-0082,East,France,Texas,Philadelphia,Unknown,Usd
+STR-0083,West,Unknown,California,Toronto,63994-5141,GBP
+STR-0084,West,United States,New York,Sydney,75232-2539,USD
+STR-0085,Central,France,New York,Toronto,Unknown,CAD
+STR-0086,West,United States,Texas,Toronto,52554,Usd
+STR-0087,Central,United Kingdom,California,London,Unknown,EUR
+STR-0088,West,Australia,Ontario,Los Angeles,60610-7760,EUR
+STR-0089,East,Canada,Ontario,Sydney,13503-6296,CAD
+STR-0090,Central,United States,Ontario,Unknown,Unknown,Usd
+STR-0091,Central,France,New York,Los Angeles,Unknown,USD
+STR-0092,Central,Australia,New York,London,Unknown,GBP
+STR-0093,South,United States,Florida,Toronto,Unknown,USD
+STR-0094,South,Australia,Ontario,Toronto,56591-5407,Usd
+STR-0095,Unknown,Australia,Florida,Los Angeles,15254-9577,EUR
+STR-0096,West,Canada,Florida,Chicago,Unknown,EUR
+STR-0097,Central,United Kingdom,Texas,Los Angeles,96489-3094,AUD
+STR-0098,North,Unknown,Florida,New York,68342,usd
+STR-0099,South,United States,Ontario,Philadelphia,Unknown,GBP
+STR-0100,Central,France,Unknown,Berlin,Unknown,EUR
+STR-0101,Central,Germany,New York,Philadelphia,13250-8148,CAD
+STR-0102,South,Australia,Florida,New York,83502,GBP
+STR-0103,Central,Germany,Florida,Berlin,Unknown,AUD
+STR-0104,North,Germany,Texas,Berlin,95235-7485,Usd
+STR-0105,Central,Germany,New York,Berlin,14213,EUR
+STR-0106,Central,Germany,Florida,Berlin,Unknown,USD
+STR-0107,North,Australia,Florida,Philadelphia,59401,CAD
+STR-0108,South,Germany,Unknown,London,75467-7166,GBP
+STR-0109,North,Australia,Texas,Los Angeles,Unknown,
+STR-0110,Central,France,Florida,Los Angeles,53966,USD
+STR-0111,Central,France,California,Paris,81623,EUR
+STR-0112,South,United States,Ontario,Houston,51632,AUD
+STR-0113,West,Germany,New York,New York,66611,AUD
+STR-0114,South,France,Florida,Chicago,70410,
+STR-0115,North,Unknown,Florida,Unknown,15427-5869,usd
+STR-0116,West,United Kingdom,Unknown,San Antonio,13588-8303,GBP
+STR-0117,South,Germany,New York,Los Angeles,72943,EUR
+STR-0118,East,United Kingdom,New York,Phoenix,Unknown,EUR
+STR-0119,Unknown,United States,California,New York,98277-4502,AUD
+STR-0120,North,Canada,California,San Antonio,77786-8768,EUR
+STR-0121,North,United States,Florida,Los Angeles,70930,
+STR-0122,East,Canada,New York,New York,Unknown,usd
+STR-0123,South,France,Texas,Sydney,29163-3279,
+STR-0124,North,Germany,Ontario,London,81060-3348,GBP
+STR-0125,East,Germany,New York,San Antonio,89953,CAD
+STR-0126,West,Germany,Texas,New York,15404,usd
+STR-0127,North,Germany,Unknown,Berlin,19351-2205,usd
+STR-0128,Unknown,Canada,New York,Unknown,19163,EUR
+STR-0129,Central,United States,Texas,Houston,Unknown,
+STR-0130,Central,Australia,Ontario,Unknown,Unknown,Usd
+STR-0131,Central,United Kingdom,Florida,Unknown,69185-6029,GBP
+STR-0132,West,Germany,California,Los Angeles,69513-5554,GBP
+STR-0133,West,Canada,Ontario,New York,53601,
+STR-0134,South,France,Florida,Paris,38018,AUD
+STR-0135,Central,United Kingdom,California,London,15178-4864,USD
+STR-0136,Central,Australia,New York,Los Angeles,Unknown,
+STR-0137,West,Unknown,Florida,Houston,Unknown,USD
+STR-0138,Central,United Kingdom,California,New York,40765,CAD
+STR-0139,Central,United States,New York,San Antonio,Unknown,GBP
+STR-0140,West,Germany,Texas,Philadelphia,43123-2655,CAD
+STR-0141,South,Australia,Texas,Los Angeles,93207-8803,GBP
+STR-0142,Central,Australia,Texas,Chicago,Unknown,usd
+STR-0143,East,France,New York,San Antonio,31830-7008,
+STR-0144,North,Germany,Texas,London,Unknown,GBP
+STR-0145,South,Germany,New York,Phoenix,Unknown,CAD
+STR-0146,Central,France,New York,Sydney,Unknown,CAD
+STR-0147,West,Australia,Texas,Philadelphia,Unknown,EUR
+STR-0148,East,Australia,Florida,London,98047-1299,Usd
+STR-0149,West,Canada,Florida,Chicago,64898-5161,CAD
+STR-0150,South,United States,California,San Antonio,Unknown,EUR
+STR-0151,East,France,California,Unknown,38139-6366,
+STR-0152,South,United States,California,Sydney,25373-9767,
+STR-0153,West,Australia,Ontario,Houston,Unknown,
+STR-0154,East,France,Florida,Paris,52027,AUD
+STR-0155,Central,United States,Unknown,Chicago,23445-7685,GBP
+STR-0156,South,United Kingdom,California,Los Angeles,65629,GBP
+STR-0157,West,Australia,New York,San Antonio,86875,USD
+STR-0158,South,France,California,Phoenix,88314-8258,USD
+STR-0159,East,France,New York,Houston,44185-7943,EUR
+STR-0160,West,Germany,New York,Los Angeles,33048-1691,Usd
+STR-0161,East,United Kingdom,California,Paris,56461,AUD
+STR-0162,West,Unknown,California,Phoenix,Unknown,
+STR-0163,East,United Kingdom,Texas,Los Angeles,17542-7463,AUD
+STR-0164,West,United Kingdom,Ontario,Paris,Unknown,AUD
+STR-0165,Central,Germany,New York,Los Angeles,20109-1828,CAD
+STR-0166,East,Unknown,Florida,Sydney,16311-1052,Usd
+STR-0167,Unknown,Germany,Florida,Los Angeles,Unknown,Usd
+STR-0168,South,United States,New York,San Antonio,Unknown,Usd
+STR-0169,East,Germany,Unknown,New York,63154,usd
+STR-0170,West,Australia,Unknown,Sydney,23680,CAD
+STR-0171,Central,Australia,Unknown,Berlin,17196,Usd
+STR-0172,North,United Kingdom,Texas,Unknown,Unknown,
+STR-0173,West,United Kingdom,New York,Berlin,80525,Usd
+STR-0174,East,France,New York,New York,Unknown,Usd
+STR-0175,West,Canada,New York,Toronto,77910,usd
+STR-0176,Unknown,United States,New York,Chicago,79215-8015,USD
+STR-0177,West,Canada,Unknown,Toronto,21522-8722,
+STR-0178,Unknown,France,Unknown,Chicago,Unknown,AUD
+STR-0179,Unknown,Australia,New York,Chicago,27677,Usd
+STR-0180,West,United Kingdom,Texas,Phoenix,Unknown,
+STR-0181,South,United Kingdom,New York,Unknown,35658-9979,CAD
+STR-0182,West,United Kingdom,New York,New York,85689-2556,usd
+STR-0183,East,United States,Florida,New York,Unknown,usd
+STR-0184,South,France,Texas,Phoenix,76903-5244,CAD
+STR-0185,Unknown,United Kingdom,Florida,Paris,Unknown,USD
+STR-0186,Central,Unknown,New York,Houston,61044-2574,USD
+STR-0187,Unknown,United States,Florida,Berlin,Unknown,GBP
+STR-0188,Central,United Kingdom,Florida,New York,Unknown,EUR
+STR-0189,East,France,Texas,Philadelphia,11327-6479,EUR
+STR-0190,South,Australia,Florida,Toronto,Unknown,GBP
+STR-0191,South,Canada,New York,Berlin,24101,usd
+STR-0192,East,Unknown,Unknown,Chicago,97334-3094,EUR
+STR-0193,Unknown,United States,New York,New York,Unknown,usd
+STR-0194,Unknown,Germany,Ontario,San Antonio,22182,
+STR-0195,East,United States,Ontario,London,73016-2600,AUD
+STR-0196,Unknown,Germany,Unknown,New York,Unknown,usd
+STR-0197,Unknown,France,California,Unknown,Unknown,CAD
+STR-0198,West,Germany,New York,Toronto,Unknown,AUD
+STR-0199,North,France,Florida,Toronto,33115,EUR
+STR-0200,West,United States,Florida,Phoenix,Unknown,AUD
+STR-0201,Central,Australia,Texas,Phoenix,Unknown,USD
+STR-0202,North,Canada,Unknown,London,88074-3471,Usd
+STR-0203,North,Australia,New York,London,34118-6822,Usd
+STR-0204,East,United States,Ontario,London,Unknown,USD
+STR-0205,West,Germany,Florida,Berlin,38967,AUD
+STR-0206,West,Germany,Florida,New York,82510-2593,Usd
+STR-0207,Central,Canada,California,London,91806,EUR
+STR-0208,Unknown,United States,Unknown,New York,93957-5763,CAD
+STR-0209,Central,Australia,Texas,Chicago,Unknown,GBP
+STR-0210,West,United States,California,London,37416,AUD
+STR-0211,East,Australia,New York,Los Angeles,Unknown,EUR
+STR-0212,West,United Kingdom,New York,Paris,Unknown,EUR
+STR-0213,Central,Germany,California,Los Angeles,91772,AUD
+STR-0214,Central,United States,Ontario,Chicago,Unknown,usd
+STR-0215,Central,United Kingdom,Texas,Toronto,55823-9914,
+STR-0216,West,France,New York,London,Unknown,EUR
+STR-0217,East,Unknown,New York,Paris,75125-2068,usd
+STR-0218,South,Germany,New York,Phoenix,58668-1058,Usd
+STR-0219,South,United Kingdom,Ontario,Phoenix,62296-9375,AUD
+STR-0220,North,Germany,Florida,London,90689-6907,AUD
+STR-0221,South,Australia,Unknown,Sydney,Unknown,Usd
+STR-0222,South,United Kingdom,Unknown,Philadelphia,Unknown,AUD
+STR-0223,East,United States,Ontario,Phoenix,40233-7244,AUD
+STR-0224,South,United Kingdom,New York,Chicago,Unknown,USD
+STR-0225,Unknown,United States,Texas,Los Angeles,29998-3982,GBP
+STR-0226,Central,United Kingdom,Ontario,London,81904-1453,AUD
+STR-0227,West,United Kingdom,New York,Los Angeles,78205,CAD
+STR-0228,North,United States,Florida,London,Unknown,USD
+STR-0229,East,Unknown,New York,Berlin,28858,EUR
+STR-0230,North,United Kingdom,Florida,Sydney,20275,AUD
+STR-0231,North,Canada,Unknown,New York,63684-9575,CAD
+STR-0232,Central,Germany,Florida,Unknown,89194-1929,Usd
+STR-0233,East,United States,New York,Paris,64567-4798,usd
+STR-0234,North,United States,New York,Los Angeles,32343-2473,USD
+STR-0235,East,United States,New York,New York,59672,EUR
+STR-0236,West,France,Ontario,Los Angeles,Unknown,usd
+STR-0237,Unknown,United Kingdom,Florida,Toronto,70341-4451,AUD
+STR-0238,West,Australia,New York,New York,Unknown,usd
+STR-0239,Central,Germany,Florida,Philadelphia,Unknown,EUR
+STR-0240,South,United States,New York,Phoenix,61751-2037,Usd
+STR-0241,East,Unknown,New York,New York,62165,CAD
+STR-0242,East,United Kingdom,Florida,Sydney,88258-7538,
+STR-0243,South,Australia,Texas,London,39511,Usd
+STR-0244,East,France,California,Houston,Unknown,CAD
+STR-0245,North,Germany,Florida,Los Angeles,16609,Usd
+STR-0246,East,United Kingdom,Unknown,Unknown,59278,usd
+STR-0247,West,United States,Texas,Berlin,90675,AUD
+STR-0248,West,Unknown,New York,New York,50435,Usd
+STR-0249,Unknown,United Kingdom,Florida,New York,Unknown,Usd
+STR-0250,South,Canada,New York,Los Angeles,34702-7396,GBP
+STR-0251,East,Canada,Florida,Philadelphia,58227-2471,Usd
+STR-0252,North,United Kingdom,Florida,Unknown,Unknown,GBP
+STR-0253,North,Unknown,Texas,Unknown,16764,Usd
+STR-0254,Central,Australia,New York,Paris,Unknown,GBP
+STR-0255,West,United Kingdom,Ontario,Sydney,Unknown,
+STR-0256,East,United States,New York,Paris,44094,
+STR-0257,South,Canada,California,New York,91013,Usd
+STR-0258,East,France,California,Unknown,71031-1113,GBP
+STR-0259,East,Unknown,Ontario,San Antonio,81252,usd
+STR-0260,Central,Canada,California,Toronto,54337-6130,AUD
+STR-0261,South,Unknown,Texas,New York,21870,CAD
+STR-0262,East,Germany,Florida,Berlin,49935-7062,
+STR-0263,East,United States,Texas,Paris,Unknown,
+STR-0264,East,Germany,Unknown,Paris,Unknown,
+STR-0265,East,Canada,New York,Berlin,Unknown,EUR
+STR-0266,Central,France,Unknown,New York,98700-9920,CAD
+STR-0267,East,Germany,Ontario,Los Angeles,Unknown,EUR
+STR-0268,Central,Australia,Unknown,New York,95217,
+STR-0269,Central,Germany,Texas,Sydney,Unknown,EUR
+STR-0270,North,Canada,New York,Paris,91725-6402,GBP
+STR-0271,Central,France,New York,Chicago,26404-6139,GBP
+STR-0272,North,Canada,Texas,Toronto,92065,GBP
+STR-0273,Unknown,Unknown,Florida,Houston,92266-1157,GBP
+STR-0274,East,France,New York,Berlin,Unknown,usd
+STR-0275,North,Australia,New York,Chicago,Unknown,usd
+STR-0276,Central,United States,Unknown,New York,17582,CAD
+STR-0277,West,Canada,New York,Houston,20081,GBP
+STR-0278,East,France,New York,New York,Unknown,EUR
+STR-0279,Unknown,Canada,Unknown,Chicago,Unknown,CAD
+STR-0280,Unknown,Australia,Unknown,Sydney,79391-9681,Usd
+STR-0281,North,United States,Florida,New York,Unknown,CAD
+STR-0282,East,France,New York,Toronto,25420-9925,USD
+STR-0283,East,France,Texas,Houston,67275,Usd
+STR-0284,West,Unknown,New York,London,Unknown,EUR
+STR-0285,Central,France,Texas,Phoenix,Unknown,GBP
+STR-0286,South,Germany,New York,New York,85940,usd
+STR-0287,North,Unknown,Florida,San Antonio,56045-8337,Usd
+STR-0288,Unknown,Australia,New York,Houston,71779,EUR
+STR-0289,West,United States,Ontario,Toronto,Unknown,
+STR-0290,South,Unknown,Florida,Paris,Unknown,GBP
+STR-0291,Central,United States,California,Philadelphia,72018-9702,usd
+STR-0292,North,Canada,Ontario,New York,50437-6583,AUD
+STR-0293,Unknown,United States,Texas,London,Unknown,CAD
+STR-0294,Central,United States,New York,New York,64076-4379,AUD
+STR-0295,North,Canada,New York,Berlin,22710,USD
+STR-0296,South,United Kingdom,Unknown,Chicago,50932,
+STR-0297,Central,United States,New York,Los Angeles,31264,Usd
+STR-0298,South,Australia,Texas,New York,23816-4101,usd
+STR-0299,East,Canada,Florida,Unknown,63904-4204,AUD
+STR-0300,Unknown,United Kingdom,Unknown,New York,15716-5891,Usd
+STR-0301,East,United States,Unknown,New York,Unknown,EUR
+STR-0302,West,United Kingdom,California,Berlin,37019,
+STR-0303,Central,United States,New York,London,60413,EUR
+STR-0304,Central,United States,Florida,Los Angeles,86554,usd
+STR-0305,East,Australia,California,Sydney,26573-4325,CAD
+STR-0306,Central,Canada,New York,London,92330,
+STR-0307,Central,Canada,Florida,Chicago,17920,
+STR-0308,North,United States,Florida,Houston,36112-4584,GBP
+STR-0309,West,Australia,California,Los Angeles,20899-7056,usd
+STR-0310,Central,Australia,New York,Sydney,30398-1269,GBP
+STR-0311,East,Australia,New York,Los Angeles,45937,GBP
+STR-0312,North,United Kingdom,Texas,Paris,Unknown,USD
+STR-0313,West,France,New York,Los Angeles,Unknown,EUR
+STR-0314,East,United Kingdom,New York,Los Angeles,98746-5192,GBP
+STR-0315,Central,Germany,Florida,Chicago,54044,AUD
+STR-0316,Central,United Kingdom,Florida,San Antonio,Unknown,CAD
+STR-0317,Central,United States,Ontario,Los Angeles,10621,CAD
+STR-0318,East,Germany,Ontario,London,Unknown,GBP
+STR-0319,North,United Kingdom,California,New York,Unknown,CAD
+STR-0320,Central,Australia,Unknown,New York,84719,AUD
+STR-0321,East,Australia,Florida,Philadelphia,63587,EUR
+STR-0322,North,Germany,Unknown,Los Angeles,78485-9637,
+STR-0323,Central,United States,Unknown,Sydney,21061-5299,USD
+STR-0324,North,United Kingdom,California,Los Angeles,69070,
+STR-0325,West,France,Unknown,London,18609-9793,AUD
+STR-0326,South,France,New York,Los Angeles,Unknown,CAD
+STR-0327,West,Unknown,New York,Sydney,98880,EUR
+STR-0328,Central,United Kingdom,Unknown,Sydney,Unknown,Usd
+STR-0329,North,Germany,Florida,Philadelphia,Unknown,GBP
+STR-0330,Central,United States,Texas,Phoenix,Unknown,AUD
+STR-0331,South,Unknown,Florida,New York,80160,EUR
+STR-0332,Central,United States,New York,Paris,40620,CAD
+STR-0333,South,Canada,Florida,London,43091,GBP
+STR-0334,Central,Canada,New York,San Antonio,68786-5632,USD
+STR-0335,North,Germany,Texas,New York,54672-6963,EUR
+STR-0336,Unknown,Canada,Florida,New York,50341-4809,CAD
+STR-0337,Central,Australia,New York,San Antonio,29153,
+STR-0338,South,France,Ontario,London,61425-2651,Usd
+STR-0339,West,Unknown,California,New York,94644-6653,GBP
+STR-0340,West,Australia,Ontario,New York,40170-7274,USD
+STR-0341,South,Australia,New York,Sydney,Unknown,AUD
+STR-0342,South,United Kingdom,Florida,San Antonio,Unknown,CAD
+STR-0343,East,Germany,New York,San Antonio,Unknown,CAD
+STR-0344,East,Canada,New York,New York,23479-1919,GBP
+STR-0345,North,France,Unknown,Houston,32978,GBP
+STR-0346,South,United States,New York,Berlin,Unknown,EUR
+STR-0347,North,United States,Texas,New York,70420,
+STR-0348,West,France,Florida,Unknown,87187,CAD
+STR-0349,Central,United States,Florida,Los Angeles,85484,usd
+STR-0350,East,United States,Florida,Philadelphia,54284,GBP
+STR-0351,West,United Kingdom,Texas,New York,94836,Usd
+STR-0352,East,Germany,Texas,San Antonio,81948,CAD
+STR-0353,South,Canada,California,Los Angeles,85783-3997,Usd
+STR-0354,West,Germany,New York,Los Angeles,66685,CAD
+STR-0355,South,United States,Florida,London,94662,Usd
+STR-0356,South,United States,Unknown,New York,69227,USD
+STR-0357,Central,Germany,Florida,Philadelphia,34393-7285,Usd
+STR-0358,South,Australia,New York,New York,88672,GBP
+STR-0359,Unknown,Canada,New York,Paris,Unknown,usd
+STR-0360,North,Australia,New York,Paris,Unknown,GBP
+STR-0361,North,Germany,Texas,New York,Unknown,usd
+STR-0362,North,Australia,Texas,Toronto,53692-9746,GBP
+STR-0363,Central,United States,New York,Chicago,39857,EUR
+STR-0364,North,France,Unknown,Berlin,95616,
+STR-0365,North,United States,New York,Paris,Unknown,Usd
+STR-0366,Unknown,Canada,Unknown,Sydney,Unknown,CAD
+STR-0367,South,Canada,Ontario,Phoenix,Unknown,
+STR-0368,Unknown,Australia,New York,New York,Unknown,
+STR-0369,North,France,Unknown,Los Angeles,Unknown,GBP
+STR-0370,East,Australia,California,New York,Unknown,EUR
+STR-0371,West,France,New York,Houston,27774,USD
+STR-0372,South,Germany,Ontario,New York,Unknown,AUD
+STR-0373,East,Germany,California,Los Angeles,32953,AUD
+STR-0374,South,United States,New York,New York,41596,AUD
+STR-0375,East,France,Florida,Toronto,64693,EUR
+STR-0376,West,Germany,New York,Los Angeles,83538-4653,
+STR-0377,West,United States,New York,Philadelphia,Unknown,AUD
+STR-0378,Unknown,Canada,New York,Chicago,47340,Usd
+STR-0379,East,United Kingdom,New York,Toronto,72016-3501,AUD
+STR-0380,East,United States,New York,Chicago,64704,
+STR-0381,West,France,Florida,New York,24610-6166,
+STR-0382,Unknown,United States,New York,Houston,80490-3799,
+STR-0383,Central,United Kingdom,Ontario,Paris,Unknown,AUD
+STR-0384,East,Unknown,Ontario,San Antonio,Unknown,AUD
+STR-0385,North,France,Florida,Paris,87859,EUR
+STR-0386,South,Canada,New York,London,Unknown,
+STR-0387,West,United Kingdom,Ontario,Toronto,Unknown,GBP
+STR-0388,North,Australia,California,Philadelphia,30764,GBP
+STR-0389,Central,Canada,California,New York,73096,usd
+STR-0390,East,Germany,New York,Paris,98749-1584,AUD
+STR-0391,East,Australia,Unknown,Houston,Unknown,CAD
+STR-0392,Central,United States,New York,Los Angeles,Unknown,GBP
+STR-0393,North,Germany,Texas,Chicago,27071-5383,usd
+STR-0394,East,Canada,California,Sydney,56852-5025,usd
+STR-0395,North,Canada,New York,Berlin,25957,CAD
+STR-0396,East,Germany,Florida,Phoenix,32723-8181,GBP
+STR-0397,Central,Australia,Unknown,New York,Unknown,USD
+STR-0398,West,United States,Florida,New York,23743-9870,EUR
+STR-0399,South,Australia,New York,Los Angeles,30914,GBP
+STR-0400,North,Australia,Texas,Houston,37514-3630,AUD
+STR-0401,Central,United States,Unknown,San Antonio,Unknown,Usd
+STR-0402,North,Australia,Unknown,Houston,Unknown,Usd
+STR-0403,West,Canada,Florida,New York,Unknown,Usd
+STR-0404,Central,United States,New York,Los Angeles,Unknown,USD
+STR-0405,East,France,Florida,Houston,Unknown,usd
+STR-0406,Central,Canada,Texas,Houston,79433,AUD
+STR-0407,Central,United Kingdom,Unknown,Chicago,92720-2179,GBP
+STR-0408,Unknown,Canada,New York,New York,99977-4239,AUD
+STR-0409,East,France,New York,Sydney,64770-5849,usd
+STR-0410,Central,United Kingdom,Ontario,Toronto,78287,USD
+STR-0411,East,France,California,New York,Unknown,AUD
+STR-0412,West,Unknown,Florida,Berlin,77541-5511,GBP
+STR-0413,West,Canada,Ontario,Los Angeles,44915-9016,USD
+STR-0414,Central,France,Texas,Houston,76764,usd
+STR-0415,East,Canada,New York,Toronto,16677,
+STR-0416,South,United Kingdom,New York,Phoenix,Unknown,AUD
+STR-0417,East,United States,New York,Phoenix,38581,CAD
+STR-0418,East,France,New York,New York,Unknown,GBP
+STR-0419,North,United States,New York,Sydney,64700,GBP
+STR-0420,Unknown,United States,Texas,New York,Unknown,GBP
+STR-0421,Central,United Kingdom,Texas,New York,55473-3184,usd
+STR-0422,Central,Australia,Ontario,Houston,43004-9875,
+STR-0423,Unknown,United Kingdom,New York,New York,Unknown,Usd
+STR-0424,North,United States,Florida,Unknown,Unknown,GBP
+STR-0425,West,Germany,Texas,San Antonio,Unknown,AUD
+STR-0426,East,United Kingdom,California,Sydney,53717-2182,AUD
+STR-0427,Unknown,United Kingdom,California,Philadelphia,57309,CAD
+STR-0428,Unknown,Unknown,New York,Phoenix,16495,CAD
+STR-0429,North,France,California,Unknown,Unknown,AUD
+STR-0430,North,Canada,Florida,Philadelphia,45474-9580,
+STR-0431,Central,United States,New York,Phoenix,31032-6587,GBP
+STR-0432,South,Australia,New York,Philadelphia,Unknown,USD
+STR-0433,South,Canada,Unknown,Phoenix,80956,USD
+STR-0434,Central,United States,New York,New York,Unknown,USD
+STR-0435,Central,Germany,California,London,63745-5610,EUR
+STR-0436,West,Unknown,California,San Antonio,32326,GBP
+STR-0437,South,Germany,New York,Los Angeles,19556-8985,Usd
+STR-0438,North,United Kingdom,New York,New York,77980,
+STR-0439,East,Unknown,Unknown,Philadelphia,61103-5937,EUR
+STR-0440,East,United Kingdom,Florida,New York,21243,
+STR-0441,West,United States,New York,Chicago,74171,
+STR-0442,South,United States,Florida,London,43944,USD
+STR-0443,South,Canada,Ontario,Houston,Unknown,CAD
+STR-0444,East,United States,New York,San Antonio,29040-2118,usd
+STR-0445,East,United Kingdom,Ontario,New York,Unknown,AUD
+STR-0446,North,Australia,New York,Phoenix,33048,usd
+STR-0447,Central,Germany,Florida,Phoenix,69921-2956,
+STR-0448,Unknown,France,Unknown,Paris,68284,CAD
+STR-0449,Central,Germany,California,Phoenix,26097-9303,EUR
+STR-0450,Unknown,United States,Florida,New York,71124,EUR
+STR-0451,North,Australia,New York,Paris,Unknown,AUD
+STR-0452,Unknown,France,New York,Berlin,36534-6164,GBP
+STR-0453,East,Germany,Unknown,Philadelphia,82603,CAD
+STR-0454,North,United Kingdom,New York,Paris,40228,AUD
+STR-0455,Central,United States,New York,New York,Unknown,AUD
+STR-0456,South,United States,Florida,New York,93766,
+STR-0457,Central,France,New York,Berlin,Unknown,Usd
+STR-0458,West,France,Unknown,Toronto,Unknown,CAD
+STR-0459,South,Australia,Florida,Sydney,88966,Usd
+STR-0460,North,France,Florida,New York,60869-3327,usd
+STR-0461,Central,Canada,Florida,Unknown,98468,CAD
+STR-0462,West,Australia,Florida,Houston,59924,Usd
+STR-0463,West,France,Florida,London,70590-1616,USD
+STR-0464,Central,United Kingdom,Ontario,Houston,Unknown,USD
+STR-0465,South,France,New York,New York,61961,Usd
+STR-0466,East,United Kingdom,New York,San Antonio,35287-3800,CAD
+STR-0467,South,Canada,New York,Chicago,53759,EUR
+STR-0468,North,Germany,Florida,Paris,45226,GBP
+STR-0469,South,United Kingdom,Florida,Chicago,63357,CAD
+STR-0470,East,Australia,New York,Philadelphia,82170-9870,EUR
+STR-0471,South,Australia,California,Unknown,Unknown,
+STR-0472,Central,Unknown,California,New York,Unknown,EUR
+STR-0473,East,United Kingdom,Unknown,Toronto,99581,AUD
+STR-0474,Central,Unknown,New York,Houston,41121,usd
+STR-0475,Unknown,United States,New York,Chicago,Unknown,CAD
+STR-0476,Unknown,Canada,Ontario,New York,Unknown,GBP
+STR-0477,East,Canada,Unknown,Sydney,Unknown,usd
+STR-0478,Central,United Kingdom,Ontario,New York,Unknown,
+STR-0479,East,United Kingdom,Texas,Los Angeles,41790-5294,AUD
+STR-0480,North,France,New York,New York,Unknown,EUR
+STR-0481,West,Unknown,California,Sydney,62565-1199,USD
+STR-0482,Central,Canada,Ontario,Toronto,Unknown,CAD
+STR-0483,West,Australia,New York,Chicago,55411,EUR
+STR-0484,North,France,Unknown,San Antonio,Unknown,EUR
+STR-0485,East,Canada,Florida,Paris,48570,GBP
+STR-0486,South,United States,New York,New York,15542,Usd
+STR-0487,South,Australia,Ontario,Paris,19592,
+STR-0488,Unknown,France,California,New York,63993,AUD
+STR-0489,West,United Kingdom,Ontario,San Antonio,53803-4602,USD
+STR-0490,East,France,Ontario,Paris,32937,
+STR-0491,West,Australia,Unknown,Los Angeles,Unknown,
+STR-0492,West,United States,New York,Chicago,83243,usd
+STR-0493,Central,United States,New York,New York,29698,
+STR-0494,South,Unknown,Unknown,Philadelphia,Unknown,
+STR-0495,East,Australia,Unknown,Unknown,23806-4489,Usd
+STR-0496,West,United States,Florida,New York,Unknown,CAD
+STR-0497,East,United Kingdom,Florida,Chicago,55170,AUD
+STR-0498,Unknown,France,Florida,Los Angeles,54917,
+STR-0499,Unknown,United Kingdom,Florida,Toronto,54840,GBP
+STR-0500,West,Australia,Texas,New York,40641,Usd

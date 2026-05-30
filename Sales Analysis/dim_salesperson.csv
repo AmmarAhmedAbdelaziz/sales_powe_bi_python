@@ -1,0 +1,202 @@
+salesperson_id,salesperson_name,store_id,notes
+EMP-0001,Alice Green,STR-0012,
+EMP-0002,Dan Blue,STR-0240,
+EMP-0003,Carol Black,STR-0470,
+EMP-0004,Dan Blue,STR-0255,Fast delivery requested
+EMP-0005,Carol Black,STR-0197,Leave at door
+EMP-0006,Dan Blue,STR-0389,Gift wrap
+EMP-0007,Dan Blue,STR-0280,
+EMP-0008,Alice Green,STR-0175,Leave at door
+EMP-0009,Alice Green,STR-0183,Leave at door
+EMP-0010,Bob White,STR-0123,Fast delivery requested
+EMP-0011,Unknown,STR-0419,Fast delivery requested
+EMP-0012,Carol Black,STR-0380,Leave at door
+EMP-0013,Alice Green,STR-0369,Fast delivery requested
+EMP-0014,Unknown,STR-0241,Leave at door
+EMP-0015,Alice Green,STR-0287,
+EMP-0016,Dan Blue,STR-0223,Leave at door
+EMP-0017,Dan Blue,STR-0232,
+EMP-0018,Dan Blue,STR-0024,Fast delivery requested
+EMP-0019,Carol Black,STR-0351,
+EMP-0020,Dan Blue,,Leave at door
+EMP-0021,Bob White,STR-0020,Leave at door
+EMP-0022,Bob White,STR-0052,Gift wrap
+EMP-0023,Alice Green,,
+EMP-0024,Dan Blue,STR-0448,
+EMP-0025,Dan Blue,STR-0419,
+EMP-0026,Alice Green,STR-0349,Leave at door
+EMP-0027,Dan Blue,STR-0219,
+EMP-0028,Dan Blue,STR-0114,
+EMP-0029,Carol Black,STR-0208,
+EMP-0030,Alice Green,STR-0061,Gift wrap
+EMP-0031,Dan Blue,STR-0008,Gift wrap
+EMP-0032,Alice Green,STR-0348,Leave at door
+EMP-0033,Dan Blue,STR-0474,Fast delivery requested
+EMP-0034,Bob White,STR-0311,
+EMP-0035,Bob White,STR-0225,Gift wrap
+EMP-0036,Dan Blue,STR-0070,Gift wrap
+EMP-0037,Bob White,STR-0279,Fast delivery requested
+EMP-0038,Unknown,STR-0254,Leave at door
+EMP-0039,Dan Blue,STR-0377,Gift wrap
+EMP-0040,Carol Black,STR-0184,
+EMP-0041,Carol Black,STR-0144,Fast delivery requested
+EMP-0042,Alice Green,STR-0084,
+EMP-0043,Unknown,STR-0137,Fast delivery requested
+EMP-0044,Bob White,STR-0167,Gift wrap
+EMP-0045,Bob White,STR-0144,
+EMP-0046,Unknown,STR-0033,
+EMP-0047,Bob White,STR-0331,Fast delivery requested
+EMP-0048,Alice Green,STR-0216,Leave at door
+EMP-0049,Unknown,STR-0200,Leave at door
+EMP-0050,Carol Black,STR-0344,
+EMP-0051,Dan Blue,STR-0423,
+EMP-0052,Dan Blue,STR-0093,
+EMP-0053,Dan Blue,STR-0346,
+EMP-0054,Carol Black,STR-0300,
+EMP-0055,Alice Green,STR-0112,Fast delivery requested
+EMP-0056,Carol Black,STR-0195,Fast delivery requested
+EMP-0057,Unknown,STR-0490,Fast delivery requested
+EMP-0058,Dan Blue,STR-0312,
+EMP-0059,Unknown,STR-0354,Gift wrap
+EMP-0060,Bob White,STR-0050,
+EMP-0061,Dan Blue,STR-0157,
+EMP-0062,Bob White,STR-0044,Leave at door
+EMP-0063,Alice Green,STR-0241,
+EMP-0064,Unknown,STR-0288,
+EMP-0065,Carol Black,STR-0140,
+EMP-0066,Bob White,STR-0344,
+EMP-0067,Bob White,STR-0438,
+EMP-0068,Alice Green,STR-0287,
+EMP-0069,Unknown,STR-0324,
+EMP-0070,Carol Black,STR-0084,
+EMP-0071,Carol Black,STR-0132,
+EMP-0072,Carol Black,STR-0120,
+EMP-0073,Unknown,,
+EMP-0074,Carol Black,STR-0363,
+EMP-0075,Unknown,STR-0494,
+EMP-0076,Bob White,STR-0394,Fast delivery requested
+EMP-0077,Alice Green,STR-0289,Fast delivery requested
+EMP-0078,Alice Green,STR-0188,Fast delivery requested
+EMP-0079,Alice Green,STR-0009,
+EMP-0080,Bob White,STR-0492,
+EMP-0081,Alice Green,STR-0050,
+EMP-0082,Dan Blue,STR-0245,Fast delivery requested
+EMP-0083,Unknown,STR-0165,Leave at door
+EMP-0084,Dan Blue,STR-0116,Fast delivery requested
+EMP-0085,Bob White,STR-0063,
+EMP-0086,Carol Black,STR-0481,
+EMP-0087,Alice Green,STR-0261,Fast delivery requested
+EMP-0088,Alice Green,STR-0279,
+EMP-0089,Dan Blue,STR-0361,
+EMP-0090,Unknown,STR-0251,
+EMP-0091,Alice Green,STR-0185,Leave at door
+EMP-0092,Dan Blue,STR-0074,
+EMP-0093,Unknown,STR-0315,Fast delivery requested
+EMP-0094,Unknown,STR-0265,
+EMP-0095,Unknown,STR-0322,
+EMP-0096,Alice Green,STR-0306,
+EMP-0097,Carol Black,STR-0240,
+EMP-0098,Alice Green,STR-0216,Gift wrap
+EMP-0099,Alice Green,STR-0363,
+EMP-0100,Bob White,STR-0444,
+EMP-0101,Alice Green,STR-0449,
+EMP-0102,Alice Green,STR-0344,Fast delivery requested
+EMP-0103,Alice Green,STR-0109,Gift wrap
+EMP-0104,Alice Green,STR-0234,Leave at door
+EMP-0105,Carol Black,STR-0074,Gift wrap
+EMP-0106,Alice Green,STR-0135,
+EMP-0107,Alice Green,STR-0019,
+EMP-0108,Alice Green,STR-0452,Fast delivery requested
+EMP-0109,Unknown,STR-0152,Leave at door
+EMP-0110,Carol Black,STR-0146,
+EMP-0111,Unknown,,
+EMP-0112,Carol Black,STR-0427,Gift wrap
+EMP-0113,Carol Black,STR-0240,Fast delivery requested
+EMP-0114,Unknown,STR-0263,
+EMP-0115,Carol Black,STR-0146,
+EMP-0116,Bob White,STR-0188,
+EMP-0117,Alice Green,STR-0092,Leave at door
+EMP-0118,Bob White,STR-0147,
+EMP-0119,Carol Black,STR-0308,Gift wrap
+EMP-0120,Dan Blue,STR-0407,
+EMP-0121,Unknown,STR-0210,Leave at door
+EMP-0122,Alice Green,STR-0066,Gift wrap
+EMP-0123,Carol Black,STR-0326,
+EMP-0124,Carol Black,STR-0182,Gift wrap
+EMP-0125,Alice Green,STR-0343,
+EMP-0126,Bob White,STR-0156,Gift wrap
+EMP-0127,Alice Green,STR-0306,Gift wrap
+EMP-0128,Bob White,STR-0246,Gift wrap
+EMP-0129,Unknown,STR-0275,
+EMP-0130,Alice Green,STR-0061,
+EMP-0131,Unknown,STR-0201,
+EMP-0132,Carol Black,STR-0050,Gift wrap
+EMP-0133,Bob White,STR-0368,
+EMP-0134,Dan Blue,STR-0351,
+EMP-0135,Alice Green,STR-0439,Gift wrap
+EMP-0136,Dan Blue,STR-0114,Leave at door
+EMP-0137,Alice Green,STR-0186,Leave at door
+EMP-0138,Unknown,STR-0454,Fast delivery requested
+EMP-0139,Carol Black,STR-0362,
+EMP-0140,Bob White,STR-0292,Fast delivery requested
+EMP-0141,Alice Green,STR-0193,Gift wrap
+EMP-0142,Unknown,STR-0446,Leave at door
+EMP-0143,Unknown,STR-0459,Fast delivery requested
+EMP-0144,Carol Black,STR-0134,
+EMP-0145,Dan Blue,STR-0263,Leave at door
+EMP-0146,Alice Green,STR-0446,
+EMP-0147,Alice Green,STR-0020,Leave at door
+EMP-0148,Dan Blue,STR-0217,
+EMP-0149,Unknown,STR-0037,
+EMP-0150,Dan Blue,STR-0253,
+EMP-0151,Bob White,STR-0402,
+EMP-0152,Alice Green,STR-0231,
+EMP-0153,Dan Blue,STR-0366,Gift wrap
+EMP-0154,Alice Green,STR-0285,Gift wrap
+EMP-0155,Alice Green,STR-0423,
+EMP-0156,Alice Green,STR-0276,Leave at door
+EMP-0157,Bob White,STR-0254,Fast delivery requested
+EMP-0158,Dan Blue,STR-0047,
+EMP-0159,Carol Black,STR-0009,Leave at door
+EMP-0160,Alice Green,STR-0080,
+EMP-0161,Alice Green,STR-0116,Gift wrap
+EMP-0162,Bob White,STR-0312,
+EMP-0163,Alice Green,STR-0301,Fast delivery requested
+EMP-0164,Bob White,STR-0470,
+EMP-0165,Unknown,STR-0456,Fast delivery requested
+EMP-0166,Carol Black,STR-0310,
+EMP-0167,Unknown,STR-0383,
+EMP-0168,Unknown,STR-0356,
+EMP-0169,Carol Black,STR-0178,Gift wrap
+EMP-0170,Bob White,STR-0397,Leave at door
+EMP-0171,Carol Black,STR-0461,
+EMP-0172,Alice Green,STR-0484,Leave at door
+EMP-0173,Alice Green,STR-0463,Fast delivery requested
+EMP-0174,Bob White,STR-0215,Gift wrap
+EMP-0175,Bob White,STR-0008,
+EMP-0176,Dan Blue,STR-0265,Fast delivery requested
+EMP-0177,Alice Green,STR-0216,Fast delivery requested
+EMP-0178,Alice Green,STR-0384,
+EMP-0179,Alice Green,STR-0377,
+EMP-0180,Carol Black,STR-0484,
+EMP-0181,Alice Green,STR-0229,
+EMP-0182,Bob White,STR-0136,Leave at door
+EMP-0183,Unknown,STR-0106,
+EMP-0184,Alice Green,STR-0076,Leave at door
+EMP-0185,Unknown,STR-0045,Gift wrap
+EMP-0186,Carol Black,STR-0444,
+EMP-0187,Alice Green,STR-0378,Gift wrap
+EMP-0188,Alice Green,STR-0470,Gift wrap
+EMP-0189,Alice Green,STR-0094,
+EMP-0190,Alice Green,STR-0171,Fast delivery requested
+EMP-0191,Unknown,STR-0169,
+EMP-0192,Alice Green,STR-0354,
+EMP-0193,Carol Black,STR-0137,Leave at door
+EMP-0194,Carol Black,STR-0334,
+EMP-0195,Carol Black,STR-0368,
+EMP-0196,Alice Green,STR-0429,
+EMP-0197,Dan Blue,STR-0338,Gift wrap
+EMP-0198,Carol Black,STR-0085,
+EMP-0199,Dan Blue,STR-0121,
+EMP-0200,Carol Black,STR-0011,
+,Bob White,STR-0179,Fast delivery requested
